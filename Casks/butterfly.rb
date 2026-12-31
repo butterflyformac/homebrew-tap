@@ -1,6 +1,6 @@
 cask "butterfly" do
-  version "1.31.13"
-  sha256 "82f09f0e41f990fa4a9c3c2abf19ff9c077a22e309bf3f0c17eda221b677614d"
+  version "1.31.14"
+  sha256 "4f179522b2d96e4837895bcb745b73f5b4d1de34871c5b13c7a8aa3b90c66728"
 
   url "https://github.com/butterflyformac/releases/releases/download/v#{version}/Butterfly-#{version}.zip"
   name "Butterfly for Mac"
